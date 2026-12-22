@@ -5,3 +5,6 @@ __pycache__/
 *.csv
 *.pdf
 .DS_Store.vscode/
+
+.vscode/
+.DS_Store
