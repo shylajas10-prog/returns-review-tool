@@ -1,0 +1,731 @@
+[
+  {
+    "order_id": "22a3042008f7107444e1004a7a2ca944",
+    "order_date": "2017-12-27",
+    "delivery_date": "2018-01-19",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "ferramentas_jardim",
+        "price": 49.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "32e229fa77e1933548f2304a2b4d7dc7",
+    "order_date": "2017-10-04",
+    "delivery_date": "2017-10-17",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 57.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "5cc9158bdd66e341bc4085933657d306",
+    "order_date": "2017-10-18",
+    "delivery_date": "2017-10-26",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "cool_stuff",
+        "price": 19.6,
+        "final_sale": true
+      }
+    ]
+  },
+  {
+    "order_id": "64186fc41dae6b5dcb3e6b743d4220a1",
+    "order_date": "2017-08-09",
+    "delivery_date": "2017-08-16",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "moveis_decoracao",
+        "price": 148.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "8e350e1e4254bd7c68913b98bde7d3a7",
+    "order_date": "2017-05-19",
+    "delivery_date": "2017-05-31",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "casa_conforto",
+        "price": 89.9,
+        "final_sale": false
+      },
+      {
+        "item_id": 2,
+        "category": "cama_mesa_banho",
+        "price": 89.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "0f0dcb31ebe72939367eaebbcd5699c5",
+    "order_date": "2017-10-30",
+    "delivery_date": "2017-11-03",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "papelaria",
+        "price": 169.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "3ef3c976c86d9ea7e4758728a87732f0",
+    "order_date": "2017-03-17",
+    "delivery_date": "2017-03-30",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "cama_mesa_banho",
+        "price": 199.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "34fe5a39b9e65ac47aac2872c3538c41",
+    "order_date": "2017-10-28",
+    "delivery_date": "2017-11-08",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "telefonia",
+        "price": 254.9,
+        "final_sale": true
+      }
+    ]
+  },
+  {
+    "order_id": "e42d675de97fa2ce82d7090d2e1627de",
+    "order_date": "2017-10-08",
+    "delivery_date": "2017-10-20",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "cama_mesa_banho",
+        "price": 114.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "e0a9cf740e0d9556b36d96b271d96838",
+    "order_date": "2017-11-13",
+    "delivery_date": "2017-11-25",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 99.49,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "072e34b42ad90d7472e9a798f19a6bdb",
+    "order_date": "2017-01-31",
+    "delivery_date": "2017-02-10",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "cama_mesa_banho",
+        "price": 69.9,
+        "final_sale": true
+      }
+    ]
+  },
+  {
+    "order_id": "964c1e8e56d744d63b0087e6f30692e6",
+    "order_date": "2017-05-11",
+    "delivery_date": "2017-05-23",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "cama_mesa_banho",
+        "price": 114.99,
+        "final_sale": true
+      }
+    ]
+  },
+  {
+    "order_id": "4240d84451ff02c5a7f3f34926699cd9",
+    "order_date": "2017-12-01",
+    "delivery_date": "2017-12-12",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "construcao_ferramentas_construcao",
+        "price": 548.35,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "7ef1da1730f64df72be4189c5ea58c66",
+    "order_date": "2017-01-20",
+    "delivery_date": "2017-02-02",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "moveis_decoracao",
+        "price": 49.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "36f34e0afd0f39f2a94e0988c4a5047c",
+    "order_date": "2018-06-03",
+    "delivery_date": "2018-06-13",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "informatica_acessorios",
+        "price": 138.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "28e269302feb6f72832f8c443652b8a9",
+    "order_date": "2018-06-27",
+    "delivery_date": "2018-07-10",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "pet_shop",
+        "price": 31.99,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "3784bc92c8ff0ca207ed55629e5df7e9",
+    "order_date": "2018-07-05",
+    "delivery_date": "2018-07-23",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 70.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "0fe0d22222f747a218a2596963d8b364",
+    "order_date": "2018-01-23",
+    "delivery_date": "2018-01-29",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 65.89,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "7be1e90857091733dbf1e7d916c84e01",
+    "order_date": "2018-05-30",
+    "delivery_date": "2018-06-12",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "eletrodomesticos",
+        "price": 53.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "74599b2f01a4dc2150e3e9c9d8ecab7f",
+    "order_date": "2018-08-02",
+    "delivery_date": "2018-08-10",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "automotivo",
+        "price": 31.99,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "6cb134bb285a64b0425d1fdaa00d4214",
+    "order_date": "2018-07-01",
+    "delivery_date": "2018-07-10",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "relogios_presentes",
+        "price": 1999.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "b447563e8e07210bdadc8ffac30703da",
+    "order_date": "2018-01-07",
+    "delivery_date": "2018-01-12",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "moveis_decoracao",
+        "price": 93.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "9bf24c99c60f8ca327fd952471b5bee2",
+    "order_date": "2018-01-06",
+    "delivery_date": "2018-01-26",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 40.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "3fc92f79759d64684c5d19448a12642f",
+    "order_date": "2018-05-16",
+    "delivery_date": "2018-05-18",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "pet_shop",
+        "price": 16.9,
+        "final_sale": true
+      }
+    ]
+  },
+  {
+    "order_id": "e2005caf6477eb1b0a0bcce785ecbb5d",
+    "order_date": "2018-02-23",
+    "delivery_date": "2018-03-28",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "perfumaria",
+        "price": 277.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "d9cce1189df2e1b16f34c16c80f29f2a",
+    "order_date": "2018-08-16",
+    "delivery_date": "2018-08-27",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "utilidades_domesticas",
+        "price": 99.99,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "ce702ac732df2f01cb1dd548866ae56e",
+    "order_date": "2018-03-11",
+    "delivery_date": "2018-03-19",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "informatica_acessorios",
+        "price": 149.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "bf6ead07100465b8b825c67e0f6dd2d0",
+    "order_date": "2018-08-15",
+    "delivery_date": "2018-08-17",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 15.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "199e57082aefc964e7135792059718a9",
+    "order_date": "2018-03-23",
+    "delivery_date": null,
+    "status": "shipped",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "relogios_presentes",
+        "price": 38.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "a32c76ce96d7b4cf912b2ae1ee6a8258",
+    "order_date": "2018-08-02",
+    "delivery_date": null,
+    "status": "shipped",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "utilidades_domesticas",
+        "price": 218.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "3b4ad687e7e5190db827e1ae5a8989dd",
+    "order_date": "2018-06-28",
+    "delivery_date": null,
+    "status": "shipped",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "relogios_presentes",
+        "price": 844.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "e9cd616f98d71b98fd6464ec06a6f763",
+    "order_date": "2018-04-03",
+    "delivery_date": null,
+    "status": "shipped",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "informatica_acessorios",
+        "price": 24.89,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "86c8fd057d184ed3d5059a43d58ff5db",
+    "order_date": "2017-10-11",
+    "delivery_date": null,
+    "status": "processing",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "telefonia",
+        "price": 865.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "3e170726582244699b156f1c7044223a",
+    "order_date": "2017-11-06",
+    "delivery_date": null,
+    "status": "canceled",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "informatica_acessorios",
+        "price": 399.99,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "3b6bf8d07e34c52b0f65c58afb3df15b",
+    "order_date": "2017-11-23",
+    "delivery_date": "2017-12-11",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 1299.9,
+        "final_sale": true
+      }
+    ]
+  },
+  {
+    "order_id": "e383eea23b0b645f90cbb25a13a2ab93",
+    "order_date": "2018-05-07",
+    "delivery_date": "2018-06-05",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 64.99,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "00f98eaeddb9debc8df8cb27e08216d4",
+    "order_date": "2017-10-18",
+    "delivery_date": "2017-10-23",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "perfumaria",
+        "price": 51.6,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "957ba0861ba82e4446aa2f105b7f794b",
+    "order_date": "2018-08-16",
+    "delivery_date": "2018-08-24",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 16.0,
+        "final_sale": true
+      }
+    ]
+  },
+  {
+    "order_id": "a3f9bebb285f1758e8c3115c754d76d4",
+    "order_date": "2017-09-29",
+    "delivery_date": "2017-10-06",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 12.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "e529c3dca69fcce22a39a059514c4ae7",
+    "order_date": "2017-05-11",
+    "delivery_date": "2017-05-13",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 63.92,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "6653526158fc41798fd489f9b3c86b56",
+    "order_date": "2018-07-27",
+    "delivery_date": "2018-07-31",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "relogios_presentes",
+        "price": 69.0,
+        "final_sale": false
+      },
+      {
+        "item_id": 2,
+        "category": "relogios_presentes",
+        "price": 49.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "eef924919d7199a92f9a37712b57885d",
+    "order_date": "2017-07-08",
+    "delivery_date": "2017-07-27",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "utilidades_domesticas",
+        "price": 99.9,
+        "final_sale": false
+      },
+      {
+        "item_id": 2,
+        "category": "utilidades_domesticas",
+        "price": 99.9,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "daf610999defe00407d9c3178f42b819",
+    "order_date": "2018-02-01",
+    "delivery_date": "2018-02-07",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "cool_stuff",
+        "price": 269.0,
+        "final_sale": true
+      },
+      {
+        "item_id": 2,
+        "category": "cool_stuff",
+        "price": 269.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "DEMO-001",
+    "order_date": "2017-12-20",
+    "delivery_date": "2018-01-05",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "eletronicos",
+        "price": 100.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "DEMO-002",
+    "order_date": "2017-12-20",
+    "delivery_date": "2018-01-05",
+    "status": "delivered",
+    "channel": "store",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "eletronicos",
+        "price": 100.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "DEMO-003",
+    "order_date": "2017-12-20",
+    "delivery_date": "2018-01-05",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "beleza_saude",
+        "price": 100.0,
+        "final_sale": false
+      }
+    ]
+  },
+  {
+    "order_id": "DEMO-004",
+    "order_date": "2017-12-20",
+    "delivery_date": null,
+    "status": "shipped",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "eletronicos",
+        "price": 100.0,
+        "final_sale": false
+      }
+    ]
+  }
+]
