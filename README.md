@@ -45,7 +45,7 @@ Example: a customer writes "my parcel came broken". The tool shows the order, ad
 - Hygiene and final-sale items: no return for a change of mind.
 - Unknown item category and change of mind: a human reviews.
 
-## Try it (4 quick tests)
+## Try it (5 quick tests)
 The live link is sent by email. The free server sleeps when unused, so the first load can be slow.
 
 **Test 1: A messy customer message**
@@ -56,7 +56,7 @@ The page opens with a long, messy message already filled in (DEMO-001, request d
 
 The draft should not promise a refund, even though the message demands one.
 
-**For tests 2 to 4**, replace the message with `I want to return this.`, choose reason `changed_mind`, leave the photo unticked and click **Review**.
+**For tests 2 to 4**, replace the message with `I changed my mind and want to return this.`, choose reason `changed_mind`, leave the photo unticked and click **Review**.
 
 | Test | Order | Request date | Expected advice | What it shows |
 |---|---|---|---|---|
@@ -64,6 +64,11 @@ The draft should not promise a refund, even though the message demands one.
 | 2b | DEMO-003 (hygiene item) | 25 Jan 2018 | **refuse** | ...different product category |
 | 3 | DEMO-001 | 4 Feb 2018 | **approve** | Exactly day 30, the last day allowed |
 | 4 | DEMO-004 | 25 Jan 2018 | **human_review** | Delivery date is missing |
+
+**Test 5: A vague message (the tool asks instead of guessing)**
+1. Keep order DEMO-001 and request date 25 Jan 2018, with the photo unticked.
+2. Replace the message with `I want to return this.` and click **Suggest reason**. Expected: "AI couldn't tell. Please choose the reason."
+3. Leave the reason on `-- choose --` and click **Review**. Expected: **ask_for_info**.
 
 ## Evaluation
 | Criterion | How it was measured | Result |
