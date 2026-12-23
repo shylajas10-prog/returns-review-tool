@@ -70,9 +70,11 @@ def safe_draft(decision, problems):
 
 def write_draft(message, decision, rule_text):
     """Ask the AI for a letter, then check it."""
-    facts = {"customer_message": message, "decision": decision["recommendation"],
-             "rule_id": decision["rule_id"], "rule_text": rule_text,
-             "explanation": decision["explanation"]}
+    # Give the AI only what the customer may be told
+    facts = {"customer_message": message, "decision": decision["recommendation"]}
+    if decision["recommendation"] != "human_review":
+        facts["rule_text"] = rule_text
+        facts["explanation"] = decision["explanation"]
     if not take_ai_slot():
         return safe_draft(decision, ["Daily AI limit reached"])    
     try: 

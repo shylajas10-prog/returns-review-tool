@@ -44,7 +44,7 @@
         <select name="reason">
           <option value="" {% if form.get('reason') == '' %}selected{% endif %}>-- choose --</option>
           {% for r in reasons %}
-            <option {% if r == form.get('reason', 'damaged') %}selected{% endif %}>{{ r }}</option>
+            <option {% if r == form.get('reason', '') %}selected{% endif %}>{{ r }}</option>
           {% endfor %}
         </select>
       </label>

@@ -80,6 +80,13 @@ for order_id, channel, category, delivery in demos:
         "items": [{"item_id": 1, "category": category, "price": 100.0, "final_sale": False}],
     })
 
+# DEMO-005: ordered in 2018, so the newer policy (V2) applies
+sample.append({
+    "order_id": "DEMO-005", "order_date": "2018-03-01", "delivery_date": "2018-03-05",
+    "status": "delivered", "channel": "online",
+    "items": [{"item_id": 1, "category": "eletronicos", "price": 100.0, "final_sale": False}],
+})
+
 # Write the list to a file inside the data folder
 Path("data").mkdir(exist_ok=True)
 Path("data/sample_orders.json").write_text(json.dumps(sample, indent=2))

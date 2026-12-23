@@ -727,5 +727,20 @@
         "final_sale": false
       }
     ]
+  },
+  {
+    "order_id": "DEMO-005",
+    "order_date": "2018-03-01",
+    "delivery_date": "2018-03-05",
+    "status": "delivered",
+    "channel": "online",
+    "items": [
+      {
+        "item_id": 1,
+        "category": "eletronicos",
+        "price": 100.0,
+        "final_sale": false
+      }
+    ]
   }
 ]
