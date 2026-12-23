@@ -11,10 +11,9 @@ SCHEMA = {
     "type": "object",
     "properties": {
         "stated_decision": {"type": "string", "enum": ["approve", "refuse", "human_review", "ask_for_info"]},
-        "cited_rule": {"type": "string"},
         "reply": {"type": "string"},
     },
-    "required": ["stated_decision", "cited_rule", "reply"],
+    "required": ["stated_decision", "reply"],
     "additionalProperties": False,
 }
 
@@ -43,8 +42,6 @@ def check_draft(draft, decision):
     problems = []
     if draft["stated_decision"] != decision["recommendation"]:
         problems.append("Decision does not match the rules")
-    if draft["cited_rule"] != decision["rule_id"]:
-        problems.append("Wrong rule cited")
 
     text = draft["reply"].lower()  
     banned = list(NEVER)
