@@ -2,6 +2,7 @@ import json
 from dotenv import load_dotenv  
 from openai import OpenAI  
 from app.database import ROOT
+from app.limit import take_ai_slot
 
 load_dotenv(ROOT / ".env")  # load the key without ever showing it
 MODEL = "gpt-6-luna"
@@ -65,8 +66,10 @@ def write_draft(message, decision, rule_text):
     facts = {"customer_message": message, "decision": decision["recommendation"],
              "rule_id": decision["rule_id"], "rule_text": rule_text,
              "explanation": decision["explanation"]}
+    if not take_ai_slot():
+        return safe_draft(decision, ["Daily AI limit reached"])    
     try: 
-        client = OpenAI(timeout=30, max_retries=1)
+        client = OpenAI(timeout=30, max_retries=0)
         response = client.responses.create(
             model=MODEL,
             instructions=INSTRUCTIONS,
