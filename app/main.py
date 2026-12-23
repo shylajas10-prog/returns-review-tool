@@ -6,6 +6,7 @@ from app.draft import write_draft
 from app.records import DECISIONS, list_reviews, save_review
 from app.rules import REASONS, evaluate_return
 from app.search import get_clause, search_policy
+from app.suggest import suggest_reason
 
 app = Flask(__name__)
 build_database()  # make the orders database when the app starts
@@ -41,16 +42,24 @@ def run_review(data, reply=None):
     return {"order": order, "decision": decision, "clause": clause, "related": related, "draft": draft}
 
 
-def page(form=None, result=None, error=None, saved=False):
+def page(form=None, result=None, error=None, saved=False, suggestion=None):
     """Build the screen."""
     return render_template("review.html", form=form or {}, result=result, error=error, saved=saved,
-                           reasons=REASONS, decisions=DECISIONS, history=list_reviews()[:5])
+                           suggestion=suggestion, reasons=REASONS, decisions=DECISIONS,
+                           history=list_reviews()[:5])
 
 
 @app.get("/")  # show the empty form
 def home():
     return page()
 
+@app.post("/suggest")  # Meena clicks "Suggest reason"
+def suggest():
+    found = suggest_reason(str(request.form.get("message", ""))[:1000])
+    form = request.form.to_dict()  # keep what she already typed
+    # If unclear, leave the reason empty so she has to choose
+    form["reason"] = "" if found["reason"] == "unclear" else found["reason"]
+    return page(form=form, suggestion=found)
 
 @app.post("/review")  # Support Rep clicks "Review"
 def review():

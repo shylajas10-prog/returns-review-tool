@@ -23,3 +23,10 @@ def test_override_without_reason(monkeypatch):
     form = dict(FORM, final_decision="approve", override_reason="", reply="Hi")
     response = main.app.test_client().post("/save", data=form)
     assert "Please give a reason" in response.get_data(as_text=True)
+
+# The AI's suggestion fills the form, but no advice is given yet
+def test_suggest_only_suggests(monkeypatch):
+    monkeypatch.setattr(main, "suggest_reason", lambda message: {"reason": "wrong_item", "note": ""})
+    page = main.app.test_client().post("/suggest", data=FORM).get_data(as_text=True)
+    assert "AI suggested" in page
+    assert "Advice:" not in page  # Support Rep must still click Review

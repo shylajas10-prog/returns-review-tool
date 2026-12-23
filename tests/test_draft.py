@@ -20,3 +20,8 @@ def test_wrong_decision_is_caught():
 # The label is right but the words promise money: still caught
 def test_false_promise_is_caught():
     assert check_draft(letter("refuse", "We will refund you today."), DECISION) != []
+
+# Even when the advice is approve, the letter must not announce approval
+def test_early_approval_is_caught():
+    decision = {"recommendation": "approve", "rule_id": "ALL-DAMAGED"}
+    assert check_draft(letter("approve", "Your return is approved."), decision) != []
