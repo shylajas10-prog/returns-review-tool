@@ -1,0 +1,95 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Returns Review Tool</title>
+  <style>
+    body { font-family: sans-serif; max-width: 750px; margin: 30px auto; }
+    label { display: block; margin-top: 10px; }
+    textarea { width: 100%; height: 80px; }
+    .box { border: 1px solid #ccc; padding: 12px; margin-top: 16px; }
+    .error { color: red; } .saved { color: green; }
+  </style>
+</head>
+<body>
+  <h1>Returns Review Tool</h1>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  {% if saved %}<p class="saved">Saved to the logbook.</p>{% endif %}
+
+  {# Form 1: enter the case #}
+  <form method="post" action="/review">
+    <label>Order ID <input name="order_id" value="{{ form.get('order_id', 'DEMO-001') }}" required></label>
+    <label>Item number <input type="number" name="item_id" min="1" value="{{ form.get('item_id', 1) }}"></label>
+    <label>Request date <input type="date" name="request_date" value="{{ form.get('request_date', '2018-01-25') }}" required></label>
+    <label>Reason
+      <select name="reason">
+        {% for r in reasons %}
+          <option {% if r == form.get('reason', 'damaged') %}selected{% endif %}>{{ r }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label><input type="checkbox" name="has_photo" {% if form.get('has_photo') %}checked{% endif %}> Photo provided</label>
+    <label>Customer message <textarea name="message">{{ form.get('message', 'My parcel came broken') }}</textarea></label>
+    <button>Review</button>
+  </form>
+
+  {% if result %}
+    <div class="box">
+      <h2>Advice: {{ result.decision.recommendation }}</h2>
+      <p>{{ result.decision.explanation }}</p>
+    </div>
+
+    {% if result.order %}
+    <div class="box">
+      <h3>Order facts</h3>
+      <p>Ordered {{ result.order.order_date }}, delivered {{ result.order.delivery_date or "unknown" }}, {{ result.order.channel }}</p>
+      <ul>
+        {% for i in result.order["items"] %}
+          <li>Item {{ i.item_id }}: {{ i.category }}{% if i.final_sale %} (final sale){% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+
+    <div class="box">
+      <h3>Deciding rule</h3>
+      {% if result.clause %}<p><b>{{ result.clause.clause_id }}</b>: {{ result.clause.text }}</p>
+      {% else %}<p>No policy rule applies.</p>{% endif %}
+      <h3>Related rules</h3>
+      <ul>
+        {% for c in result.related %}<li>{{ c.clause_id }}: {{ c.text }}</li>{% endfor %}
+      </ul>
+    </div>
+
+    {# Form 2: approve or change, then save #}
+    <form class="box" method="post" action="/save">
+      {# Hidden boxes carry the case details along to the save step #}
+      {% for name in ["order_id", "item_id", "request_date", "reason", "message"] %}
+        <input type="hidden" name="{{ name }}" value="{{ form.get(name, '') }}">
+      {% endfor %}
+      {% if form.get('has_photo') %}<input type="hidden" name="has_photo" value="on">{% endif %}
+
+      <h3>Draft reply (from: {{ result.draft.source }})</h3>
+      {% for p in result.draft.problems %}<p class="error">{{ p }}</p>{% endfor %}
+      <textarea name="reply">{{ result.draft.reply }}</textarea>
+
+      <label>Your decision
+        <select name="final_decision">
+          {% for d in decisions %}
+            <option {% if d == form.get('final_decision', result.decision.recommendation) %}selected{% endif %}>{{ d }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Reason if you changed it <input name="override_reason" value="{{ form.get('override_reason', '') }}"></label>
+      <button>Save decision</button>
+    </form>
+  {% endif %}
+
+  {% if history %}
+    <h3>Last saved decisions</h3>
+    <ul>
+      {% for h in history %}<li>{{ h.order_id }}: advised {{ h.recommendation }}, decided {{ h.final_decision }} {{ h.override_reason }}</li>{% endfor %}
+    </ul>
+  {% endif %}
+</body>
+</html>
